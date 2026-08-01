@@ -47,11 +47,6 @@
         <span id="meta-age-label">Rating Usia:</span> 
         <strong style="color: var(--accent-purple);">13+ Tahun (13+)</strong>
       </div>
-      <div class="meta-item">•</div>
-      <div class="meta-item">
-        <span id="meta-updated-label">Diperbarui:</span> 
-        <strong id="meta-date">2 Agustus 2026</strong>
-      </div>
     </div>
   </header>
 
@@ -154,9 +149,7 @@
       id: {
         pageTitle: "Kebijakan Privasi - Emak Gravity | Cemerlang Tunggal Intinusa",
         badge: "📜 Kebijakan Privasi Resmi (Usia 13+)",
-        updatedLabel: "Diperbarui:",
         ageLabel: "Rating Usia:",
-        date: "2 Agustus 2026",
         
         introTitle: "1. Pendahuluan",
         introContent: `
@@ -199,7 +192,7 @@
 
         changesTitle: "6. Perubahan Kebijakan Privasi",
         changesContent: `
-          <p>Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu apabila diperlukan. Setiap pembaruan akan langsung dipublikasikan di halaman ini dengan menyertakan tanggal pembaruan terbaru.</p>
+          <p>Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu apabila diperlukan. Setiap pembaruan akan langsung dipublikasikan pada halaman ini.</p>
         `,
 
         contactTitle: "7. Hubungi Kami",
@@ -218,9 +211,7 @@
       en: {
         pageTitle: "Privacy Policy - Emak Gravity | Cemerlang Tunggal Intinusa",
         badge: "📜 Official Privacy Policy (Ages 13+)",
-        updatedLabel: "Last Updated:",
         ageLabel: "Age Rating:",
-        date: "August 2, 2026",
         
         introTitle: "1. Introduction",
         introContent: `
@@ -263,7 +254,7 @@
 
         changesTitle: "6. Changes to This Privacy Policy",
         changesContent: `
-          <p>We may update this Privacy Policy from time to time if necessary. Any updates will be posted directly on this page with an updated effective date.</p>
+          <p>We may update this Privacy Policy from time to time if necessary. Any updates will be posted directly on this page.</p>
         `,
 
         contactTitle: "7. Contact Us",
@@ -286,9 +277,7 @@
       
       document.title = data.pageTitle;
       document.getElementById('badge-policy').innerText = data.badge;
-      document.getElementById('meta-updated-label').innerText = data.updatedLabel;
       document.getElementById('meta-age-label').innerText = data.ageLabel;
-      document.getElementById('meta-date').innerText = data.date;
 
       document.getElementById('title-intro').innerText = data.introTitle;
       document.getElementById('content-intro').innerHTML = data.introContent;
