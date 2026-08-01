@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kebijakan Privasi - Emak Gravity | Cemerlang Tunggal Intinusa</title>
-  <meta name="description" content="Kebijakan Privasi resmi untuk aplikasi Emak Gravity yang dikembangkan oleh Cemerlang Tunggal Intinusa. Memahami bagaimana kami menjaga privasi pengguna.">
-  <meta name="keywords" content="Emak Gravity, Privacy Policy, Kebijakan Privasi, Cemerlang Tunggal Intinusa, Android Game">
+  <meta name="description" content="Kebijakan Privasi resmi untuk aplikasi Emak Gravity (Usia 13+) yang dikembangkan oleh Cemerlang Tunggal Intinusa. Memahami bagaimana kami menjaga privasi pengguna dan penyimpanan data 100% lokal.">
+  <meta name="keywords" content="Emak Gravity, Privacy Policy, Kebijakan Privasi, Cemerlang Tunggal Intinusa, 13+, Local Storage, Android Game">
   <link rel="icon" type="image/png" href="icon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -44,6 +44,11 @@
       </div>
       <div class="meta-item">•</div>
       <div class="meta-item">
+        <span id="meta-age-label">Rating Usia:</span> 
+        <strong style="color: var(--accent-purple);">13+ Tahun (13+)</strong>
+      </div>
+      <div class="meta-item">•</div>
+      <div class="meta-item">
         <span id="meta-updated-label">Diperbarui:</span> 
         <strong id="meta-date">2 Agustus 2026</strong>
       </div>
@@ -65,46 +70,46 @@
         </div>
       </section>
 
-      <!-- Section 2: Data Collection -->
+      <!-- Section 2: Data Collection & Sharing -->
       <section class="section" id="sec-collection">
         <h2 class="section-title">
           <span class="section-icon">2</span>
-          <span id="title-collection">Pengumpulan & Penggunaan Data</span>
+          <span id="title-collection">Bebas Pengumpulan & Pembagian Data</span>
         </h2>
         <div class="section-content" id="content-collection">
           <!-- Populated by JS -->
         </div>
       </section>
 
-      <!-- Section 3: Storage & Security -->
+      <!-- Section 3: Local Storage -->
       <section class="section" id="sec-storage">
         <h2 class="section-title">
           <span class="section-icon">3</span>
-          <span id="title-storage">Penyimpanan & Keamanan Data</span>
+          <span id="title-storage">Penyimpanan 100% Lokal</span>
         </h2>
         <div class="section-content" id="content-storage">
           <!-- Populated by JS -->
         </div>
       </section>
 
-      <!-- Section 4: Third Party -->
-      <section class="section" id="sec-thirdparty">
+      <!-- Section 4: Age Requirement -->
+      <section class="section" id="sec-age">
         <h2 class="section-title">
           <span class="section-icon">4</span>
-          <span id="title-thirdparty">Layanan Pihak Ketiga</span>
+          <span id="title-age">Batas Usia Pengguna (13+)</span>
         </h2>
-        <div class="section-content" id="content-thirdparty">
+        <div class="section-content" id="content-age">
           <!-- Populated by JS -->
         </div>
       </section>
 
-      <!-- Section 5: Children -->
-      <section class="section" id="sec-children">
+      <!-- Section 5: Third Party -->
+      <section class="section" id="sec-thirdparty">
         <h2 class="section-title">
           <span class="section-icon">5</span>
-          <span id="title-children">Privasi Anak-Anak</span>
+          <span id="title-thirdparty">Layanan Pihak Ketiga</span>
         </h2>
-        <div class="section-content" id="content-children">
+        <div class="section-content" id="content-thirdparty">
           <!-- Populated by JS -->
         </div>
       </section>
@@ -140,7 +145,7 @@
       © 2026 <strong>Cemerlang Tunggal Intinusa</strong>. All rights reserved.
     </div>
     <div style="font-size: 0.8rem; color: var(--text-dim);" id="footer-app">
-      Emak Gravity (com.tunggalintinusa.eg)
+      Emak Gravity (com.tunggalintinusa.eg) • Suitable for 13+
     </div>
   </footer>
 
@@ -148,108 +153,128 @@
     const translations = {
       id: {
         pageTitle: "Kebijakan Privasi - Emak Gravity | Cemerlang Tunggal Intinusa",
-        badge: "📜 Kebijakan Privasi resmi",
+        badge: "📜 Kebijakan Privasi Resmi (Usia 13+)",
         updatedLabel: "Diperbarui:",
+        ageLabel: "Rating Usia:",
         date: "2 Agustus 2026",
         
         introTitle: "1. Pendahuluan",
         introContent: `
-          <p>Selamat datang di <strong>Emak Gravity</strong>! Kebijakan Privasi ini menjelaskan bagaimana <strong>Cemerlang Tunggal Intinusa</strong> ("kami", "penyedia", atau "pengembang") mengelola informasi terkait aplikasi mobile Emak Gravity (<code>com.tunggalintinusa.eg</code>).</p>
+          <p>Selamat datang di <strong>Emak Gravity</strong>! Kebijakan Privasi ini menjelaskan prinsip dan komitmen <strong>Cemerlang Tunggal Intinusa</strong> ("kami", "penyedia", atau "pengembang") dalam menjaga privasi pengguna aplikasi Emak Gravity (<code>com.tunggalintinusa.eg</code>).</p>
           <div class="highlight-box">
-            Kami menghormati privasi Anda secara penuh. Aplikasi <strong>Emak Gravity</strong> dirancang untuk dapat dimainkan secara aman tanpa mengumpulkan atau menjual data pribadi pengguna.
+            🔒 <strong>Prinsip Utama Privasi Kami:</strong><br>
+            Aplikasi <strong>Emak Gravity</strong> <u>TIDAK menyimpan, TIDAK mengumpulkan, dan TIDAK membagikan</u> data pribadi pengguna kepada siapa pun. Seluruh data permainan disimpan <strong>100% secara lokal</strong> pada perangkat Anda.
           </div>
         `,
         
-        collectionTitle: "2. Pengumpulan & Penggunaan Data",
+        collectionTitle: "2. Bebas Pengumpulan & Pembagian Data",
         collectionContent: `
-          <p>Aplikasi <strong>Emak Gravity</strong> <u>TIDAK mengumpulkan, meminta, atau menyimpan informasi pribadi pengidentifikasi pengenal</u> (seperti nama, nomor telepon, alamat email pribadi, atau kontak) dari perangkat Anda saat digunakan.</p>
-          <p>Seluruh kemajuan permainan (seperti skor, status level, dan pengaturan game) disimpan secara lokal di perangkat Anda melalui sistem penyimpanan lokal aplikasi.</p>
+          <p>Kami sangat menghargai hak privasi pengguna. Aplikasi <strong>Emak Gravity</strong>:</p>
+          <ul style="margin-left: 20px; margin-top: 8px; margin-bottom: 12px; line-height: 1.8;">
+            <li><strong>TIDAK Mengumpulkan Data Pribadi:</strong> Kami tidak meminta atau mengumpulkan nama, alamat email, nomor telepon, lokasi, atau identitas pribadi lainnya.</li>
+            <li><strong>TIDAK Membagikan Data:</strong> Karena tidak ada data pribadi yang dikumpulkan, kami tidak pernah menjual, menyewakan, atau membagikan data pengguna kepada pihak ketiga mana pun.</li>
+            <li><strong>Bebas Pelacakan:</strong> Kami tidak melacak aktivitas atau riwayat penggunaan Anda di luar aplikasi.</li>
+          </ul>
         `,
 
-        storageTitle: "3. Penyimpanan & Keamanan Data",
+        storageTitle: "3. Penyimpanan 100% Lokal",
         storageContent: `
-          <p>Data simpanan permainan (*save data*) sepenuhnya disimpan pada media penyimpanan lokal perangkat pengguna. Data ini tidak diunggah ke server eksternal milik kami.</p>
-          <p>Jika Anda menghapus aplikasi dari perangkat Anda, data simpanan permainan yang tersimpan di perangkat lokal dapat terhapus sesuai dengan sistem operasi perangkat Anda.</p>
+          <p>Seluruh data permainan (termasuk kemajuan level, skor tertinggi, permata yang dikumpulkan, dan pengaturan kontrol) <strong>100% disimpan secara lokal di penyimpanan internal perangkat Anda</strong>.</p>
+          <p>Data permainan ini sepenuhnya berada dalam kendali Anda. Data tersebut tidak diunggah atau dikirimkan ke server eksternal milik kami. Apabila Anda menghapus (*uninstall*) aplikasi dari perangkat Anda, data simpanan lokal tersebut akan terhapus sesuai dengan sistem kerja perangkat Anda.</p>
         `,
 
-        thirdpartyTitle: "4. Layanan Pihak Ketiga",
+        ageTitle: "4. Batas Usia Pengguna (13 Tahun Ke Atas)",
+        ageContent: `
+          <div class="highlight-box" style="border-left-color: var(--accent-purple); background: rgba(168, 85, 247, 0.08);">
+            🎯 <strong>Persyaratan Usia:</strong><br>
+            Aplikasi <strong>Emak Gravity</strong> ditujukan dan dirancang untuk digunakan oleh pengguna berusia <strong>13 tahun ke atas (13+)</strong>.
+          </div>
+          <p>Game ini tidak menargetkan anak-anak di bawah usia 13 tahun. Karena tidak ada data pribadi yang dikumpulkan dari penggunanya, aplikasi ini sepenuhnya aman dan mematuhi aturan privasi internasional terkait perlindungan data pengguna.</p>
+        `,
+
+        thirdpartyTitle: "5. Layanan Pihak Ketiga",
         thirdpartyContent: `
-          <p>Aplikasi dapat memanfaatkan layanan standar dari sistem operasi Android (seperti Google Play Services) untuk mendukung fungsi dasar aplikasi. Layanan pihak ketiga tersebut dapat mengumpulkan informasi teknis non-pribadi sesuai dengan kebijakan privasi masing-masing penyedia layanan tersebut.</p>
-        `,
-
-        childrenTitle: "5. Privasi Anak-Anak",
-        childrenContent: `
-          <p>Aplikasi kami ramah untuk seluruh keluarga dan anak-anak. Karena aplikasi ini tidak mengumpulkan data pribadi apa pun, aplikasi ini sepenuhnya aman untuk digunakan oleh anak-anak sesuai dengan standar privasi perlindungan anak.</p>
+          <p>Aplikasi ini dapat memanfaatkan komponen standar bawaan sistem operasi Android (seperti Google Play Services) semata-mata untuk menjalankan fungsi dasar aplikasi di perangkat Android Anda. Komponen sistem tersebut berjalan sesuai dengan kebijakan privasi bawaan perangkat Android Anda.</p>
         `,
 
         changesTitle: "6. Perubahan Kebijakan Privasi",
         changesContent: `
-          <p>Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu jika diperlukan. Setiap perubahan akan dipublikasikan pada halaman ini dengan tanggal pembaruan yang diperbarui.</p>
+          <p>Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu apabila diperlukan. Setiap pembaruan akan langsung dipublikasikan di halaman ini dengan menyertakan tanggal pembaruan terbaru.</p>
         `,
 
         contactTitle: "7. Hubungi Kami",
         contactContent: `
-          <p>Jika Anda memiliki pertanyaan, masukan, atau saran mengenai Kebijakan Privasi ini, Anda dapat menghubungi kami melalui:</p>
+          <p>Jika Anda memiliki pertanyaan mengenai Kebijakan Privasi ini, Anda dapat menghubungi kami melalui informasi kontak resmi berikut:</p>
           <div class="contact-card">
             <div class="contact-info">
               🏢 <span><strong>Organisasi:</strong> Cemerlang Tunggal Intinusa</span>
             </div>
             <div class="contact-info">
-              ✉️ <span><strong>Email:</strong> <a href="mailto:tunggalintinusa@gmail.com">tunggalintinusa@gmail.com</a></span>
+              ✉️ <span><strong>Email Kontak:</strong> <a href="mailto:tunggalintinusa@gmail.com">tunggalintinusa@gmail.com</a></span>
             </div>
           </div>
         `
       },
       en: {
         pageTitle: "Privacy Policy - Emak Gravity | Cemerlang Tunggal Intinusa",
-        badge: "📜 Official Privacy Policy",
+        badge: "📜 Official Privacy Policy (Ages 13+)",
         updatedLabel: "Last Updated:",
+        ageLabel: "Age Rating:",
         date: "August 2, 2026",
         
         introTitle: "1. Introduction",
         introContent: `
-          <p>Welcome to <strong>Emak Gravity</strong>! This Privacy Policy explains how <strong>Cemerlang Tunggal Intinusa</strong> ("we", "us", or "developer") manages information related to the Emak Gravity mobile application (<code>com.tunggalintinusa.eg</code>).</p>
+          <p>Welcome to <strong>Emak Gravity</strong>! This Privacy Policy outlines the principles and commitment of <strong>Cemerlang Tunggal Intinusa</strong> ("we", "us", or "developer") regarding user privacy for the Emak Gravity application (<code>com.tunggalintinusa.eg</code>).</p>
           <div class="highlight-box">
-            We fully respect your privacy. The <strong>Emak Gravity</strong> application is designed to be played safely without collecting or selling any personal user data.
+            🔒 <strong>Our Core Privacy Commitment:</strong><br>
+            The <strong>Emak Gravity</strong> application <u>DOES NOT store, DOES NOT collect, and DOES NOT share</u> any user personal data with anyone. All game data is stored <strong>100% locally</strong> on your device.
           </div>
         `,
         
-        collectionTitle: "2. Information Collection & Use",
+        collectionTitle: "2. No Data Collection & No Sharing",
         collectionContent: `
-          <p>The <strong>Emak Gravity</strong> application <u>DOES NOT collect, request, or store personally identifiable information</u> (such as your name, phone number, personal email address, or contacts) from your device while in use.</p>
-          <p>All game progress (such as high scores, unlocked levels, and preferences) is stored locally on your device through the application's local storage system.</p>
+          <p>We deeply respect user privacy. The <strong>Emak Gravity</strong> application:</p>
+          <ul style="margin-left: 20px; margin-top: 8px; margin-bottom: 12px; line-height: 1.8;">
+            <li><strong>Does NOT Collect Personal Data:</strong> We do not ask for or collect names, email addresses, phone numbers, location data, or personal identifiers.</li>
+            <li><strong>Does NOT Share Data:</strong> Since no personal data is collected, we never sell, rent, or share user data with any third parties.</li>
+            <li><strong>No Tracking:</strong> We do not track your activity or usage history outside of the application.</li>
+          </ul>
         `,
 
-        storageTitle: "3. Data Storage & Security",
+        storageTitle: "3. 100% Local Storage",
         storageContent: `
-          <p>Game save data is stored entirely on the user's local device storage. This data is not uploaded to any external servers owned by us.</p>
-          <p>If you uninstall the application from your device, locally stored game progress data may be removed according to your device's operating system settings.</p>
+          <p>All game data (including level progress, high scores, collected gems, and control settings) is <strong>100% stored locally on your device's internal storage</strong>.</p>
+          <p>This save data remains entirely under your control. It is never uploaded or transmitted to any external servers owned by us. Uninstalling the application from your device will clear this local save data according to your device's operating system.</p>
         `,
 
-        thirdpartyTitle: "4. Third-Party Services",
+        ageTitle: "4. Age Requirement (Ages 13 and Older)",
+        ageContent: `
+          <div class="highlight-box" style="border-left-color: var(--accent-purple); background: rgba(168, 85, 247, 0.08);">
+            🎯 <strong>Age Rating & Requirement:</strong><br>
+            The <strong>Emak Gravity</strong> application is intended and designed for users aged <strong>13 and older (13+)</strong>.
+          </div>
+          <p>This game is not targeted at children under the age of 13. Because zero personal data is collected from users, the application is completely safe and fully complies with international user data protection standards.</p>
+        `,
+
+        thirdpartyTitle: "5. Third-Party Services",
         thirdpartyContent: `
-          <p>The application may utilize standard Android operating system services (such as Google Play Services) to support basic application functionality. These third-party services may collect non-personal technical information in accordance with their respective privacy policies.</p>
-        `,
-
-        childrenTitle: "5. Children's Privacy",
-        childrenContent: `
-          <p>Our application is family-friendly and suitable for all ages. Because this application does not collect any personal data, it is completely safe for children to play in accordance with child privacy protection standards.</p>
+          <p>The application may utilize standard Android operating system components (such as Google Play Services) solely to execute essential app functionalities on your Android device. These system components operate in accordance with your Android device's built-in privacy policies.</p>
         `,
 
         changesTitle: "6. Changes to This Privacy Policy",
         changesContent: `
-          <p>We may update this Privacy Policy from time to time as necessary. Any changes will be posted on this page with an updated effective date.</p>
+          <p>We may update this Privacy Policy from time to time if necessary. Any updates will be posted directly on this page with an updated effective date.</p>
         `,
 
         contactTitle: "7. Contact Us",
         contactContent: `
-          <p>If you have any questions, feedback, or inquiries regarding this Privacy Policy, feel free to contact us at:</p>
+          <p>If you have any questions regarding this Privacy Policy, please feel free to reach out to us at:</p>
           <div class="contact-card">
             <div class="contact-info">
               🏢 <span><strong>Organization:</strong> Cemerlang Tunggal Intinusa</span>
             </div>
             <div class="contact-info">
-              ✉️ <span><strong>Email:</strong> <a href="mailto:tunggalintinusa@gmail.com">tunggalintinusa@gmail.com</a></span>
+              ✉️ <span><strong>Contact Email:</strong> <a href="mailto:tunggalintinusa@gmail.com">tunggalintinusa@gmail.com</a></span>
             </div>
           </div>
         `
@@ -262,6 +287,7 @@
       document.title = data.pageTitle;
       document.getElementById('badge-policy').innerText = data.badge;
       document.getElementById('meta-updated-label').innerText = data.updatedLabel;
+      document.getElementById('meta-age-label').innerText = data.ageLabel;
       document.getElementById('meta-date').innerText = data.date;
 
       document.getElementById('title-intro').innerText = data.introTitle;
@@ -273,11 +299,11 @@
       document.getElementById('title-storage').innerText = data.storageTitle;
       document.getElementById('content-storage').innerHTML = data.storageContent;
 
+      document.getElementById('title-age').innerText = data.ageTitle;
+      document.getElementById('content-age').innerHTML = data.ageContent;
+
       document.getElementById('title-thirdparty').innerText = data.thirdpartyTitle;
       document.getElementById('content-thirdparty').innerHTML = data.thirdpartyContent;
-
-      document.getElementById('title-children').innerText = data.childrenTitle;
-      document.getElementById('content-children').innerHTML = data.childrenContent;
 
       document.getElementById('title-changes').innerText = data.changesTitle;
       document.getElementById('content-changes').innerHTML = data.changesContent;
